@@ -4,24 +4,24 @@
             <table class="hoogseizoen">
                 <tbody>
                     <tr>
-                        <th>Hoogseizoen: juli en augustus</th>
+                        <th>Hoogseizoen: juni t/m augustus</th>
                         <th>1-2 personen</th>
                         <th>3-4 personen</th>
                     </tr>
                     <tr>
                         <td><h5>Weekendarrangement</h5>Aankomst vrijdag - vertrek maandag</td>
-                        <td>€ 315</td>
-                        <td>€ 415</td>
+                        <td>€ 375</td>
+                        <td>€ 475</td>
                     </tr>
                     <tr>
                         <td><h5>Midweekarrangement</h5>Aankomst maandag - vertrek vrijdag</td>
-                        <td>€ 400</td>
-                        <td>€ 535</td>
+                        <td>€ 500</td>
+                        <td>€ 635</td>
                     </tr>
                     <tr>
                         <td><h5>Weekarrangement</h5>Aankomst vrijdag - vertrek vrijdag</td>
-                        <td>€ 665</td>
-                        <td>€ 900</td>
+                        <td>€ 875</td>
+                        <td>€ 1110</td>
                     </tr>
                 </tbody>
             </table>
@@ -31,30 +31,30 @@
             <table class="laagseizoen">
                 <tbody>
                     <tr>
-                        <th>Laagseizoen: september t/m juni</th>
+                        <th>Laagseizoen: september t/m mei</th>
                         <th>1-2 personen</th>
                         <th>3-4 personen</th>
                     </tr>
                     <tr>
                         <td><h5>Weekendarrangement</h5>Aankomst vrijdag - vertrek maandag</td>
-                        <td>€ 300</td>
-                        <td>€ 390</td>
+                        <td>€ 345</td>
+                        <td>€ 445</td>
                     </tr>
                     <tr>
                         <td><h5>Midweekarrangement</h5>Aankomst maandag - vertrek vrijdag</td>
-                        <td>€ 385</td>
-                        <td>€ 480</td>
+                        <td>€ 460</td>
+                        <td>€ 595</td>
                     </tr>
                     <tr>
                         <td><h5>Weekarrangement</h5>Aankomst vrijdag - vertrek vrijdag</td>
-                        <td>€ 650</td>
-                        <td>€ 795</td>
+                        <td>€ 805</td>
+                        <td>€ 1040</td>
                     </tr>
                 </tbody>
             </table>
 
            <div class="info-block">
-                <p>De prijzen zijn exclusief toeristenbelasting €2,26 p.p per nacht en de eindschoonmaak van €55,00<br>
+                <p>De prijzen zijn exclusief toeristenbelasting €2,35 p.p per nacht en de eindschoonmaak van €55,00<br>
                     Betalingen: 20% bij reservering, restbedrag 1 week van te voren op rekening of contant bij aankomst.</p>
                 <p>Aankomsttijd: vanaf 15:00 uur.<br>
                     Vertrektijd: voor 11:00 uur.</p>
