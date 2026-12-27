@@ -16,7 +16,7 @@
                 <img src="../assets/images/trap_dg.jpeg" alt="">
             </figure>
             <figure>
-                <img src="../assets/images/slaapkamer_boven_dg.jpeg" alt="">
+                <img src="../assets/images/slaapkamer_boven1_dg.jpeg" alt="">
             </figure>
             <figure>
                 <img src="../assets/images/zithoek_dg.jpeg" alt="">

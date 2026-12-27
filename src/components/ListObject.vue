@@ -2,8 +2,8 @@
     <div class="background">
     <div class="container-wrapper">
         <h2 class="ease-title">Indeling</h2>
-            <p>Het gehele appartement is voorzien van airco.</p>
             <div class="list">
+                <p>Het gehele appartement is voorzien van airco.</p>
                 <h3>Begane grond</h3>
                     <h4>Woonkamer</h4>
                         <ul>
